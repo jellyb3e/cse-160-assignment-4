@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Blocky WORLD!</title>
+  </head>
+
+  <body onload="main()">
+    <p>
+      Julia Manou <br>
+      jmanou@ucsc.edu <br>
+      Notes to Grader: <br>
+      hi !!! this is a continuation of the last assignment,
+      which has the world, my animal, and a small game. i also 
+      have the obj loader. my spotlight is pretty small, and it's
+      pointed at the teapot to your left when you start.<br>
+    </p>
+    <canvas id="webgl" width="600" height="600">
+    Please use a browser that supports "canvas"
+    </canvas>
+
+    <div id="perf-stats">
+      hi :]
+    </div>
+    <div id="win-stats"></div>
+    <div>
+      <button id="toggleNormal">toggle normals</button>
+      <button id="toggleLight">toggle light</button>
+      <button id="toggleSpot">toggle spotlight</button>
+    </div>
+    <div>
+      Light X <input type="range" min="-250" max="250" value="0" class="slider" id="lightSliderX"> 
+      Light Y <input type="range" min="-250" max="250" value="100" class="slider" id="lightSliderY"> 
+      Light Z <input type="range" min="-250" max="250" value="-200" class="slider" id="lightSliderZ">     
+    </div>
+
+    <script src="../lib/webgl-utils.js"></script>
+    <script src="../lib/webgl-debug.js"></script>
+    <script src="../lib/cuon-utils.js"></script>
+    <script src="../lib/cuon-matrix-cse160.js"></script>
+    <script src="Cube.js"></script>
+    <script src="Camera.js"></script>
+    <script src="Sphere.js"></script>
+    <script src="Model.js"></script>
+    <script src="asg4.js"></script>
+  </body>
+</html>
